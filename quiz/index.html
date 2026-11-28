@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Which Rocky's Hot Sauce Are You? Take the Quiz</title>
+<meta name="description" content="Answer a few quick questions about what you eat and how much heat you like, and we'll match you with your Rocky's flavor.">
+<link rel="canonical" href="https://bennyd1985.github.io/rockys-pages/quiz/">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rocky's Hot Sauce">
+<meta property="og:title" content="Which Rocky's Hot Sauce Are You? Take the Quiz">
+<meta property="og:description" content="Answer a few quick questions about what you eat and how much heat you like, and we'll match you with your Rocky's flavor.">
+<meta property="og:url" content="https://bennyd1985.github.io/rockys-pages/quiz/">
+<meta property="og:image" content="https://rockyshotsauce.com/wp-content/uploads/2022/04/7.jpg">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="1080">
+<meta property="og:image:alt" content="Rocky's Honey Hot, Garlic and Bacon hot sauce bottles">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Which Rocky's Hot Sauce Are You? Take the Quiz">
+<meta name="twitter:description" content="Answer a few quick questions about what you eat and how much heat you like, and we'll match you with your Rocky's flavor.">
+<meta name="twitter:image" content="https://rockyshotsauce.com/wp-content/uploads/2022/04/7.jpg">
+<meta name="theme-color" content="#c8281e">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap" id="app" aria-live="polite">
+
+  <section class="screen" id="intro">
+    <p class="kicker">Rocky's Hot Sauce</p>
+    <h1>Which Rocky's sauce are you?</h1>
+    <p class="lede">Six quick questions. One sauce that fits you like a glove.</p>
+    <img class="hero" id="heroImg" alt="All six Rocky's Hot Sauce bottles: Bacon, Garlic, Honey Hot, Original, Nashville Style and Taco" width="720" height="428">
+    <button class="btn primary" id="startBtn" type="button">Start the quiz</button>
+    <p class="fine">Takes about 30 seconds. No sign up. Nothing is saved.</p>
+  </section>
+
+  <section class="screen" id="question" hidden>
+    <div class="topbar">
+      <button class="back" id="backBtn" type="button" aria-label="Previous question">Back</button>
+      <p class="count" id="count">1 of 6</p>
+    </div>
+    <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="6" aria-valuenow="1" id="bar"><span id="barFill"></span></div>
+    <h2 id="qText" tabindex="-1"></h2>
+    <div class="options" id="options"></div>
+  </section>
+
+  <section class="screen" id="result" hidden>
+    <p class="kicker">You are</p>
+    <h2 class="rname" id="rName" tabindex="-1"></h2>
+    <div class="rhero">
+      <img id="rImg" alt="" width="141" height="340">
+      <div class="rinfo">
+        <p class="tag" id="rTag"></p>
+        <div class="meter" id="rMeter" aria-hidden="true"></div>
+        <p class="heat" id="rHeat"></p>
+      </div>
+    </div>
+    <p class="rdesc" id="rDesc"></p>
+    <p class="best" id="rBest"></p>
+
+    <h3>Your pack</h3>
+    <a class="card main" id="packMain" rel="noopener">
+      <img id="packImg" alt="" width="360" height="360">
+      <span class="ctext"><strong id="packName"></strong><span id="packNote"></span><em>Shop on rockyshotsauce.com</em></span>
+    </a>
+    <a class="card" id="packAlt" rel="noopener">
+      <span class="ctext"><strong>Build Your Own 6 Pack</strong><span id="altNote"></span><em>Shop on rockyshotsauce.com</em></span>
+    </a>
+    <a class="textlink" id="sauceLink" rel="noopener"></a>
+    <a class="textlink" id="miniLink" rel="noopener" href="https://rockyshotsauce.com/product/mini-6-pack/">Want to taste all six first? Try the Mini 6 Pack</a>
+
+    <div class="runner" id="runner" hidden>
+      <p>Close second: <strong id="rrName"></strong></p>
+      <a class="textlink" id="rrLink" rel="noopener"></a>
+    </div>
+
+    <div class="actions">
+      <button class="btn primary" id="shareBtn" type="button">Share the quiz</button>
+      <button class="btn ghost" id="againBtn" type="button">Take it again</button>
+    </div>
+    <p class="fine" id="shareMsg" role="status"></p>
+  </section>
+
+  <footer>
+    <p>From Oreland, PA. Since 2011. No artificial preservatives.</p>
+    <p><a href="https://rockyshotsauce.com/" rel="noopener">rockyshotsauce.com</a></p>
+  </footer>
+</main>
+<script src="assets.js"></script>
+<script src="quiz.js"></script>
+</body>
+</html>
